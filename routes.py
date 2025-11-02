@@ -294,7 +294,7 @@ def otp_verify():
                 return redirect(url_for('index'))
             else:
                 error = 'Invalid OTP. Please try again.'
-    return render_template('otp_verify.html', error=error)
+    return render_template('otp-verify-pixel.html', error=error)
 
 
 @app.route('/forgot_password', methods=['GET', 'POST'])
@@ -347,7 +347,7 @@ def forgot_password():
         else:
             flash('Email not found. Please check your email address.', 'error')
     
-    return render_template('forgot_password.html')
+    return render_template('forgot-password-pixel.html')
 
 @app.route('/reset_password', methods=['GET', 'POST'])
 def reset_password():
