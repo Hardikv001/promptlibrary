@@ -373,11 +373,11 @@ def reset_password():
         
         if otp != user.otp_code:
             flash('Invalid OTP. Please try again.', 'error')
-            return render_template('reset_password.html', email=email)
+            return render_template('reset-password-pixel.html', email=email)
         
         if new_password != confirm_password:
             flash('Passwords do not match.', 'error')
-            return render_template('reset_password.html', email=email)
+            return render_template('reset-password-pixel.html', email=email)
         
         # Update password
         user.password_hash = generate_password_hash(new_password)
@@ -387,7 +387,7 @@ def reset_password():
         flash('Password reset successful. You can now login with your new password.', 'success')
         return redirect(url_for('login'))
     
-    return render_template('reset_password.html', email=email)
+    return render_template('reset-password-pixel.html', email=email)
 
 @app.route('/logout')
 @login_required
@@ -525,7 +525,7 @@ def delete_prompt(prompt_id):
 @login_required
 def saved_prompts():
     saved = db.session.query(Prompt).join(SavedPrompt).filter(SavedPrompt.user_id == current_user.id).all()
-    return render_template('saved_prompts.html', prompts=saved[::-1])
+    return render_template('saved-prompts-pixel.html', prompts=saved[::-1])
 
 
 @app.route('/save_prompt/<int:prompt_id>', methods=['POST'])
@@ -560,8 +560,8 @@ def unsave_prompt(prompt_id):
 @app.route('/subscription',methods=['GET','POST'])
 def subscription():
     if request.method=='POST':
-        return render_template('subscription.html')
-    return render_template('subscription.html')
+        return render_template('subscription-pixel.html')
+    return render_template('subscription-pixel.html')
 
 
 @app.route('/payment', methods=['GET', 'POST'])
@@ -581,7 +581,7 @@ def payment():
             payment_capture="1"
         ))
 
-        return render_template('payment.html', 
+        return render_template('payment-pixel.html', 
                                 plan=plan, 
                                 plan_name=plan_name,
                                 amount=amount, 
