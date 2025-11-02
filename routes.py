@@ -53,7 +53,7 @@ def gallery():
     prompts = query.order_by(Prompt.id.desc()).paginate(page=page, per_page=per_page)
 
     return render_template(
-        'gallery.html',
+        'gallery-pixel.html',
         prompts=prompts,
         categories=categories,
         selected_category=category_id,
@@ -74,7 +74,7 @@ def category_page(slug):
     prompts = Prompt.query.filter_by(category_id=category.id).order_by(Prompt.id.desc()).paginate(page=page, per_page=per_page)
     categories = Category.query.all()
     return render_template(
-        'gallery.html',
+        'gallery-pixel.html',
         prompts=prompts,
         categories=categories,
         selected_category=category.id,
@@ -171,7 +171,7 @@ def login():
             return redirect(next_page) if next_page else redirect(url_for('index'))
         else:
             flash('Invalid username or password!', 'error')
-    return render_template('login.html')
+    return render_template('login-pixel.html')
 
 
 @app.route('/register', methods=['GET', 'POST'])
@@ -184,15 +184,15 @@ def register():
         import re
         if not re.match(r'^[A-Za-z0-9_]+$', username):
             flash('Username can only contain letters, numbers, and underscores!', 'error')
-            return render_template('register.html')
+            return render_template('register-pixel.html')
 
         # Check if user already exists
         if User.query.filter_by(username=username).first():
             flash('Username already exists!', 'error')
-            return render_template('register.html')
+            return render_template('register-pixel.html')
         if User.query.filter_by(email=email).first():
             flash('Email already registered!', 'error')
-            return render_template('register.html')
+            return render_template('register-pixel.html')
         import random
         otp_code = str(random.randint(100000, 999999))
         user = User(
@@ -239,7 +239,7 @@ def register():
 
         login_user(user)
         return redirect(url_for('otp_verify'))
-    return render_template('register.html')
+    return render_template('register-pixel.html')
 
 @app.route('/otp_verify', methods=['GET', 'POST'])
 @login_required

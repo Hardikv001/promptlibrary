@@ -1,0 +1,76 @@
+You are improving the Prompts Library project. Follow these precise design and functionality guidelines to make the platform look consistent, modern, and gamified — matching the landing page’s color theme, typography, and vibe.
+
+🎨 1. Global UI Consistency
+
+Use the same color palette and fonts that are already used on the landing page.
+
+Every page (Dashboard, Explore, Profile, etc.) should visually feel like the landing page — same theme, spacing, and layout consistency.
+
+The design vibe should be AI + social platform + gamified + pixel-inspired — clean, not cluttered or “chapri.”
+
+Maintain a professional and minimal visual language with a playful pixel aesthetic.
+
+🧭 2. Navigation Bar (Desktop & Mobile)
+Desktop:
+
+Use the same top navigation bar as the landing page on all pages.
+
+Smooth hover and transition effects (micro-interactions).
+
+Make sure it’s SEO and performance optimized — avoid heavy scripts.
+
+Mobile:
+
+Move the navigation bar to the bottom (like an app interface).
+
+Use pixel-style icons instead of text in the navbar.
+
+Only include important icons (e.g., Home, Explore, Upload, Profile).
+
+Move all optional links or settings to the Profile page to keep it minimal.
+
+Keep icons evenly spaced and easy to tap on mobile screens.
+
+Smooth animation on icon tap (like scale or glow).
+
+⚙️ 3. Performance & Responsiveness
+
+Mobile responsiveness is top priority — ensure perfect behavior on all screen sizes.
+
+Optimize all pages for speed and SEO.
+
+Use lazy loading where needed for images or scripts.
+
+Maintain high Lighthouse performance score.
+
+🧩 4. Landing Page Enhancements
+
+In the “What is Prompts Library” section, add the platform logo on the side — blend it smoothly into the section background or layout (not forced).
+
+Avoid using emojis anywhere — instead, use pixel-style icons or illustrations that match the overall aesthetic.
+
+Generate and include 2D pixel characters to add personality and gamified feel to the design.
+
+The page should still load fast, remain SEO-friendly, and look cohesive with other pages.
+
+🧱 5. Design Language Summary
+
+Base every element (color, font, style) on the landing page’s design language — do not introduce new color codes or fonts.
+
+Keep pixel-inspired UI elements for avatars, icons, and small decorations.
+
+Maintain clean layout, soft shadows, proper spacing, and professional visual hierarchy.
+
+🚀 6. Final Goals
+
+Unified theme and font across all pages (match landing page exactly).
+
+Bottom navbar (mobile) with pixel icons only.
+
+Performance and SEO optimized.
+
+Professional, AI-social, gamified pixel vibe.
+
+Pixel character + logo blending on landing page.
+
+Smooth user experience across devices.
