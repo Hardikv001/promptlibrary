@@ -28,7 +28,7 @@ elif db_url and db_url.startswith("postgres://"):
 if not db_url:
     db_url = "sqlite:///prompt_gallery.db"
 
-# db_url="mysql+pymysql://hardik:hardik%40005@localhost/prompt_gallery?charset=utf8mb4"
+# db_url="mysql+pymysql://root:hardik%40005@localhost/prompt_gallery?charset=utf8mb4"
 
 app.config["SQLALCHEMY_DATABASE_URI"] = db_url
 app.config["SQLALCHEMY_TRACK_MODIFICATIONS"] = False
